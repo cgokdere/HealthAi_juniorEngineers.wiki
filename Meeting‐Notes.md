@@ -18,8 +18,7 @@
 ## 📝 Key Decisions
 
 ### 1️⃣ Development Workflow & Git Flow
-
-- Direct pushes to the `main` branch are strictly prohibited.  
+  
 - The team will follow a **branch-per-feature strategy**.  
 - All code must be merged via **Pull Requests (PR)** after peer review.  
 - Weekly progress reports and technical documentation will be maintained in:
