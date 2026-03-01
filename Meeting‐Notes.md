@@ -1,84 +1,92 @@
-📅 Weekly Meeting Notes (Sprint 1)
-Date: February 26, 2026
+# 📅 Weekly Meeting Notes – Sprint 1
 
-Topic: Project Foundation, Development Workflow, and UI/UX Standards
+**Date:** March 1, 2026  
+**Topic:** Project Foundation, Development Workflow, and UI/UX Standards  
 
-👥 Participants & Roles
+---
 
-Elif İstanbulluoğlu: Product Owner 
-+2
+## 👥 Participants & Roles
 
+- **Elif İstanbulluoğlu** — Product Owner  
+- **Emre Tek** — QA / Documentation Lead  
+- **Kerim Efe Kocacık** — UX Designer  
+- **Ceren Gökdere** — Lead Developer  
+- **Göksu Bulut** — Scrum Master / Developer  
 
-Emre Tek: QA / Documentation Lead 
-+2
+---
 
+## 📝 Key Decisions
 
-Kerim Efe Kocacık: UX Designer 
-+2
+### 1️⃣ Development Workflow & Git Flow
 
+- Direct pushes to the `main` branch are strictly prohibited.  
+- The team will follow a **branch-per-feature strategy**.  
+- All code must be merged via **Pull Requests (PR)** after peer review.  
+- Weekly progress reports and technical documentation will be maintained in:
+  - GitHub Wiki  
+  - `/documents` directory  
 
-Ceren Gökdere: Lead Developer 
-+2
+---
 
+### 2️⃣ Project Management (Jira & Miro)
 
-Göksu Bulut: Scrum Master / Developer 
-+2
+- A total of **32 User Stories** were identified based on the User Manual.  
+- The project will strictly follow the **7-step clinical pipeline**:
 
-📝 Key Decisions
-1. Development Workflow & Git Flow
-To ensure code quality and stability, direct pushing to the main branch is prohibited.
+  1. Clinical Context  
+  2. Data Exploration  
+  3. Data Preparation  
+  4. Model & Parameters  
+  5. Results  
+  6. Explainability  
+  7. Ethics & Bias  
 
-The team will follow a branch-per-feature strategy; all code must be merged via Pull Requests (PR) after a peer review.
+- Jira Pages and Miro boards will be used to:
+  - Track sprint retrospectives  
+  - Document brainstorming sessions  
 
-Weekly progress reports and technical documentation will be maintained systematically in the GitHub Wiki and the /documents directory.
+---
 
-2. Project Management (Jira & Miro)
-A total of 32 User Stories have been identified based on the features listed in the User Manual.
+### 3️⃣ UI/UX & Design Standards
 
-The project will strictly follow the 7-step clinical pipeline:
-+1
+- The application will implement a consistent **green theme** aligned with the sample designs.  
+- Accessibility features approved:
+  - High Contrast (Black & White) Mode  
+  - Text Scaling support for visually impaired users  
 
-Clinical Context
+- SVG/CVG animations will be integrated to enhance interactivity within ML visualization components.  
 
-Data Exploration
+---
 
-Data Preparation
+### 4️⃣ Technical Architecture
 
-Model & Parameters
+- **Backend:** FastAPI  
+- **Frontend:** React 18  
+- **ML Engine:** scikit-learn  
 
-Results
+The following six ML models will be implemented:
 
-Explainability
+- K-Nearest Neighbors (KNN)  
+- Support Vector Machine (SVM)  
+- Decision Tree  
+- Random Forest  
+- Logistic Regression  
+- Naive Bayes  
 
-Ethics & Bias
+---
 
-Jira "Pages" and Miro boards will be used to track sprint retrospectives and brainstorming sessions.
+## 🏗️ Action Items
 
-3. UI/UX & Design Standards
-The application will feature a consistent green theme as per the sample designs.
-+1
+- **Kerim Efe (UX Designer):**  
+  Finalize the 7-step high-fidelity Figma wireframes and share the link with the development team.
 
-The team approved the implementation of accessibility features, including a High Contrast (B&W) Mode and Text Scaling for users with visual impairments.
+- **Emre (QA / Documentation Lead):**  
+  Initialize the GitHub Wiki (Home & Team pages) and document all Sprint 1 technical decisions.
 
-Special attention will be given to SVG/CVG animations to enhance the interactivity of the ML visualization components.
+- **Development Team:**  
+  Set up the repository structure and begin feature development using individual branches.
 
-4. Technical Architecture
-The project will use FastAPI for the backend and React 18 for the frontend.
-+1
+- **Product Owner:**  
+  Finalize the acceptance criteria for the top 20 prioritized user stories in Jira.
 
-The ML Engine will be powered by scikit-learn, implementing six specific models: KNN, SVM, Decision Tree, Random Forest, Logistic Regression, and Naive Bayes.
-
-🏗️ Action Items
-
-Kerim Efe: Finalize the 7-step high-fidelity wireframes in Figma and share the link with the dev team.
-+1
-
-
-Emre (QA): Initialize the GitHub Wiki Home and Team pages and document all Sprint 1 technical decisions.
-+1
-
-Development Team: Set up the repository structure and begin feature development on individual branches.
-
-
-Product Owner: Finalize the acceptance criteria for the top 20 user stories in Jira.
-+1
+---
