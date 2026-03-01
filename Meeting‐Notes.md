@@ -6,11 +6,11 @@
 
 ## 👥 Participants & Roles
 
-- **Elif İstanbulluoğlu** — Product Owner  
+- **Elif İstanbulluoğlu** — Scrum Master / Developer    
 - **Emre Tek** — QA / Documentation Lead  
 - **Kerim Efe Kocacık** — UX Designer  
 - **Ceren Gökdere** — Lead Developer  
-- **Göksu Bulut** — Scrum Master / Developer  
+- **Göksu Bulut** — Product Owner  
 
 ---
 
