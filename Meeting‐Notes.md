@@ -33,7 +33,7 @@ To ensure structured development and maintain code quality, the team decided:
 ### 🔹 UI/UX & Design
 - The color palette of the main HTML page has been updated.  
 - The following accessibility features will be implemented:
-  - Dark & Light Theme  
+  - Light & Dark Theme  
   - Text Scaling support  
 
 ---
