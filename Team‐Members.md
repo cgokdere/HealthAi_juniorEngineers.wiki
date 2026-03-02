@@ -8,9 +8,9 @@ Roles are assigned according to the official **Sprint 1 deliverables**.
 ## 📌 Role Distribution
 
 ### 🧑‍💼 Elif İstanbulluoğlu — Scrum Master / Developer
-- Writes and refines user stories  
-- Prioritizes and manages the product backlog  
-- Reviews and approves tasks based on Definition of Done  
+- Facilitates daily stand-ups  
+- Maintains the **Jira board**  
+- Leads sprint reviews and showcases  
 
 ---
 
@@ -36,9 +36,9 @@ Roles are assigned according to the official **Sprint 1 deliverables**.
 ---
 
 ### 🔄 Göksu Bulut — Product Owner
-- Facilitates daily stand-ups  
-- Maintains the **Jira board**  
-- Leads sprint reviews and showcases  
+- Writes and refines user stories  
+- Prioritizes and manages the product backlog  
+- Reviews and approves tasks based on Definition of Done  
 
 ---
 
