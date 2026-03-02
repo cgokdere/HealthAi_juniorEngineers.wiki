@@ -48,4 +48,4 @@ To ensure structured development and maintain code quality, the team decided:
 ### 🔹 Reporting
 - Weekly documentation will be systematically maintained in:
   - GitHub Wiki  
-  - `/documents` directory  
+  - `/docs` directory  
