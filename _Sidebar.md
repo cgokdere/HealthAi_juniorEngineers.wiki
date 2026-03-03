@@ -11,3 +11,4 @@
 * [[Retrospectives]]
 * [[Meeting Notes]]
 * [[Team Members]]
+* [[Weekly Stand-up Plan]]
