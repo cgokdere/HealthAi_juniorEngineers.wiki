@@ -4,7 +4,7 @@
 * [[Manual Test Plan]]
 * [[Architecture Decisions]]
 * [[Domain Coverage Plan]]
-* [[Requirements and User Stories]]
+* [[Project Requirements & Product Backlog]]
 
 ---
 ### 📅 Sprint Management
