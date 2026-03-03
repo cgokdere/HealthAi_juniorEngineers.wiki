@@ -1,4 +1,4 @@
-<h1 style="color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px;">📋 Project Requirements & Product Backlog</h1>
+<h1 style="color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px;">📋 Product Backlog</h1>
 
 <p>This document defines the complete functional requirements and complexity estimations for the 7-step clinical pipeline. Every User Story is designed to ensure functional correctness, clinical interpretability, and patient safety compliance.</p>
 
