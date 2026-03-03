@@ -1,107 +1,89 @@
-<h1>🏗️ Architecture Decisions</h1>
-<p><strong>Lead Developer:</strong> Ceren Gökdere | <strong>Developer:</strong> Elif İstanbulluoğlu</p>
+<h1 style="color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px;">🏗️ Architecture Decisions</h1>
 
-<div style="background-color: #f0f7ff; padding: 15px; border-left: 5px solid #007bff; margin-bottom: 20px;">
-  <strong>Overview:</strong> This document outlines the technical stack, system layers, and API configurations for the ML Visualization Tool project.
+<div style="background-color: #f8f9fa; padding: 15px; border-radius: 8px; border: 1px solid #dee2e6; margin-bottom: 20px;">
+  <strong>Lead Developer:</strong> Ceren Gökdere | <strong>Developer:</strong> Elif İstanbulluoğlu <br>
+  <strong>Scope:</strong> Privacy-Aware ML Web Application Architecture
 </div>
 
-<hr>
+<h2 style="color: #2980b9;">🛠️ Technical Stack</h2>
+<p>Our stack is selected to provide a seamless, secure, and interactive experience for healthcare professionals navigating the 7-step clinical pipeline.</p>
 
-<h3>🛠️ Tech Stack</h3>
-<p>The following tools were selected to support the 7-step guided pipeline and machine learning requirements:</p>
-
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 25px;">
-  <thead>
-    <tr style="background-color: #e9ecef;">
-      <th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">Layer</th>
-      <th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">Technology</th>
-      <th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">Reason</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="padding: 10px; border: 1px solid #dee2e6;"><b>Frontend</b></td>
-      <td style="padding: 10px; border: 1px solid #dee2e6;">React 18 + Vite</td>
-      <td style="padding: 10px; border: 1px solid #dee2e6;">Fast HMR and component-based UI suitable for a 7-step pipeline.</td>
-    </tr>
-    <tr>
-      <td style="padding: 10px; border: 1px solid #dee2e6;"><b>Backend</b></td>
-      <td style="padding: 10px; border: 1px solid #dee2e6;">FastAPI (Python)</td>
-      <td style="padding: 10px; border: 1px solid #dee2e6;">Auto-generated /docs endpoint and seamless scikit-learn integration.</td>
-    </tr>
-    <tr>
-      <td style="padding: 10px; border: 1px solid #dee2e6;"><b>ML Engine</b></td>
-      <td style="padding: 10px; border: 1px solid #dee2e6;">scikit-learn</td>
-      <td style="padding: 10px; border: 1px solid #dee2e6;">Includes all 6 required models out of the box.</td>
-    </tr>
-    <tr>
-      <td style="padding: 10px; border: 1px solid #dee2e6;"><b>Storage</b></td>
-      <td style="padding: 10px; border: 1px solid #dee2e6;">Browser Session Storage</td>
-      <td style="padding: 10px; border: 1px solid #dee2e6;">Zero backend cost and high privacy (state clears on tab close).</td>
-    </tr>
-  </tbody>
+<table style="width: 100%; border-collapse: collapse; margin-bottom: 25px; font-size: 13px;">
+  <tr style="background-color: #f2f2f2;">
+    <th style="padding: 10px; border: 1px solid #ddd; width: 25%;">Layer</th>
+    <th style="padding: 10px; border: 1px solid #ddd;">Technology</th>
+    <th style="padding: 10px; border: 1px solid #ddd;">Implementation Details</th>
+  </tr>
+  <tr>
+    <td style="padding: 10px; border: 1px solid #ddd;"><b>Frontend</b></td>
+    <td style="padding: 10px; border: 1px solid #ddd;">React 18 + Vite</td>
+    <td style="padding: 10px; border: 1px solid #ddd;">Browser-based UI, stepper-driven workflow, and dynamic visualization charts.</td>
+  </tr>
+  <tr>
+    <td style="padding: 10px; border: 1px solid #ddd;"><b>Backend</b></td>
+    <td style="padding: 10px; border: 1px solid #ddd;">FastAPI (Python)</td>
+    <td style="padding: 10px; border: 1px solid #ddd;">Asynchronous REST API endpoints for training, prediction, and preprocessing.</td>
+  </tr>
+  <tr>
+    <td style="padding: 10px; border: 1px solid #ddd;"><b>ML Engine</b></td>
+    <td style="padding: 10px; border: 1px solid #ddd;">scikit-learn</td>
+    <td style="padding: 10px; border: 1px solid #ddd;">Supports KNN, SVM, Decision Tree, Random Forest, Logistic Regression, and Naive Bayes.</td>
+  </tr>
+  <tr>
+    <td style="padding: 10px; border: 1px solid #ddd;"><b>Security</b></td>
+    <td style="padding: 10px; border: 1px solid #ddd;">HTTPS / PII Filtering</td>
+    <td style="padding: 10px; border: 1px solid #ddd;">Secure communication with server-side PII removal and anonymization.</td>
+  </tr>
 </table>
 
-<hr>
 
-<h3>🔌 API Endpoints (Planned)</h3>
-<p>The core endpoints enabling communication between Frontend and Backend:</p>
 
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 25px;">
-  <thead>
-    <tr style="background-color: #f8f9fa;">
-      <th style="padding: 10px; text-align: left; border: 1px solid #dee2e6;">Method</th>
-      <th style="padding: 10px; text-align: left; border: 1px solid #dee2e6;">Endpoint</th>
-      <th style="padding: 10px; text-align: left; border: 1px solid #dee2e6;">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td><code>POST</code></td><td><code>/api/preprocess</code></td><td>Clean and split uploaded CSV dataset.</td></tr>
-    <tr><td><code>POST</code></td><td><code>/api/train</code></td><td>Train selected model with given parameters.</td></tr>
-    <tr><td><code>POST</code></td><td><code>/api/predict</code></td><td>Run predictions on the test set.</td></tr>
-    <tr><td><code>GET</code></td><td><code>/api/explain</code></td><td>Return feature importance and SHAP values.</td></tr>
-    <tr><td><code>GET</code></td><td><code>/api/bias-check</code></td><td>Provide subgroup fairness metrics.</td></tr>
-    <tr><td><code>GET</code></td><td><code>/api/metrics</code></td><td>Return model evaluation metrics.</td></tr>
-    <tr><td><code>GET</code></td><td><code>/api/certificate</code></td><td>Generate the summary PDF certificate.</td></tr>
-  </tbody>
-</table>
-
-<hr>
-
-<h3>📦 System Layers</h3>
-<div style="display: flex; gap: 10px; flex-wrap: wrap;">
-  <div style="flex: 1; min-width: 250px; padding: 15px; border: 1px solid #dee2e6; border-radius: 5px;">
-    <h4>🖥️ Frontend Layer</h4>
-    <ul>
-      <li>7-step guided pipeline UI.</li>
-      <li>Domain pill bar with 20 clinical specialties.</li>
-      <li>Dynamic charts and Confusion Matrix display.</li>
-      <li>Application state stored in Session Storage.</li>
+<h2 style="color: #2980b9;">🔌 API & Data Management</h2>
+<div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px;">
+  <div style="flex: 1; min-width: 300px;">
+    <h4 style="color: #2c3e50;">Core API Endpoints</h4>
+    <ul style="font-size: 0.9em;">
+      <li><code>POST /api/schema/validate</code>: Validates dataset integrity.</li>
+      <li><code>POST /api/preprocess</code>: Handles data cleaning and splitting.</li>
+      <li><code>POST /api/train</code>: Executes model training.</li>
+      <li><code>GET /api/explain</code>: Returns interpretability (SHAP/Waterfall) results.</li>
+      <li><code>GET /api/metrics</code>: Fetches accuracy, sensitivity, and specificity.</li>
+      <li><code>GET /api/certificate</code>: Generates the final PDF summary.</li>
     </ul>
   </div>
-  <div style="flex: 1; min-width: 250px; padding: 15px; border: 1px solid #dee2e6; border-radius: 5px;">
-    <h4>🤖 ML Engine</h4>
-    <p>Supported Models:</p>
-    <ul>
-      <li>K-Nearest Neighbors (KNN)</li>
-      <li>Support Vector Machine (SVM)</li>
-      <li>Decision Tree</li>
-      <li>Random Forest</li>
-      <li>Logistic Regression</li>
-      <li>Naive Bayes</li>
-    </ul>
+  <div style="flex: 1; min-width: 300px; background-color: #fff9db; padding: 15px; border-radius: 8px; border: 1px solid #fab005;">
+    <h4 style="margin-top: 0; color: #856404;">Privacy First Storage</h4>
+    <p style="font-size: 0.85em;">All application states are stored in <b>Browser Session Storage</b>. This ensures no personal data is permanently stored on the server, and all local data is cleared once the session ends.</p>
   </div>
 </div>
 
-<hr>
+<h2 style="color: #2980b9;">📊 Project Management & QA Framework</h2>
+<table style="width: 100%; border-collapse: collapse; margin-bottom: 25px; font-size: 13px;">
+  <tr style="background-color: #f2f2f2; text-align: left;">
+    <th style="padding: 10px; border: 1px solid #ddd;">Tool</th>
+    <th style="padding: 10px; border: 1px solid #ddd;">Purpose</th>
+  </tr>
+  <tr>
+    <td style="padding: 10px; border: 1px solid #ddd;"><b>Jira</b></td>
+    <td style="padding: 10px; border: 1px solid #ddd;">Backlog management, Story Points, Velocity tracking, and Burndown charts.</td>
+  </tr>
+  <tr>
+    <td style="padding: 10px; border: 1px solid #ddd;"><b>GitHub Actions</b></td>
+    <td style="padding: 10px; border: 1px solid #ddd;">CI pipeline management (ESLint, Prettier, Lighthouse reports).</td>
+  </tr>
+  <tr>
+    <td style="padding: 10px; border: 1px solid #ddd;"><b>axe Engine</b></td>
+    <td style="padding: 10px; border: 1px solid #ddd;">Automated accessibility scans to ensure WCAG compliance.</td>
+  </tr>
+  <tr>
+    <td style="padding: 10px; border: 1px solid #ddd;"><b>Miro</b></td>
+    <td style="padding: 10px; border: 1px solid #ddd;">Sprint Retrospectives using "Keep / Improve / Try" boards.</td>
+  </tr>
+</table>
 
-<h3>🌿 Branching Strategy</h3>
-<p>The following workflow is used for repository management:</p>
+<h2 style="color: #2980b9;">🌿 Repository & Review Policy</h2>
 <ul>
-  <li><code>main</code>: Production-ready, protected branch.</li>
-  <li><code>develop</code>: Integration branch, protected.</li>
-  <li><code>feature/sprint[N]-[desc]</code>: Active feature development.</li>
+  <li><b>Branching:</b> Development occurs in dedicated feature branches, merged into <code>develop</code>, and finally <code>main</code> for production releases.</li>
+  <li><b>Pull Requests:</b> All merges require mandatory code review and at least one approval from the Lead Developer.</li>
+  <li><b>Documentation:</b> All architecture updates and meeting notes are maintained systematically in the GitHub Wiki.</li>
 </ul>
-<div style="padding: 10px; background-color: #fff3cd; border: 1px solid #ffeeba; border-radius: 5px;">
-  <strong>Review Policy:</strong> All merges to <code>main</code> and <code>develop</code> require 1 PR approval from the Lead Developer.
-</div>
