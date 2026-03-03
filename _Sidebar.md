@@ -10,4 +10,4 @@
 ### 📅 Sprint Management
 * [[Retrospectives]]
 * [[Meeting Notes]]
-* [[Meeting Notes]]
+* [[Team Members]]
