@@ -50,7 +50,7 @@ To ensure structured development and maintain code quality, the team decided:
   - GitHub Wiki  
   - `/docs` directory  
 
-<h1 style="color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px;">📅 Meeting Notes — March 3, 2026</h1>
+<h1 style="color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px;">📅 Meeting Notes 2 — March 3, 2026</h1>
 
 <div style="background-color: #f8f9fa; padding: 15px; border-left: 5px solid #2ecc71; margin-bottom: 25px;">
   <strong>Participants:</strong> Elif İstanbulluoğlu, Emre Tek, Kerim Efe Kocacık, Ceren Gökdere, Göksu Bulut. <br>
