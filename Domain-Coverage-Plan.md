@@ -1,3 +1,9 @@
+<div style="text-align: right; margin-bottom: 20px;">
+  <a href="https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/DOMAIN-COVERAGE-PLAN.pdf" 
+     style="background-color: #007bff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block;">
+     📥 Download Domain Coverage Plan (PDF)
+  </a>
+</div>
 <h1>📋 Domain Coverage Plan (Updated)</h1>
 <p><strong>ML Visualization Tool - Full Clinical Specialty Mapping</strong></p>
 
