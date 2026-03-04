@@ -80,7 +80,7 @@ To ensure structured development and maintain code quality, the team decided:
 
 <h2 style="color: #2980b9;">📋 Backlog & Documentation Strategy</h2>
 <ul>
-  <li><strong>Scope Expansion:</strong> The total number of User Stories has been officially increased from 32 to 41 to ensure full requirement coverage.</li>
+  <li><strong>Scope Expansion:</strong> The total number of User Stories has been officially increased from 32 to 40 to ensure full requirement coverage.</li>
   <li><strong>Centralized Documentation:</strong> All core files (DoD, Test Plan, etc.) will be pushed to the GitHub <code>docs/</code> directory for centralized management.</li>
 </ul>
 
