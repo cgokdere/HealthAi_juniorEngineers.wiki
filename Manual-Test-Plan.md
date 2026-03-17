@@ -70,7 +70,7 @@
     <tr><td>TC-007</td><td>Step 2</td><td>Format Valid.</td><td><b>S2</b></td><td>Non-CSV files rejected with error</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-007.png</td></tr>
     <tr><td>TC-008</td><td>Step 2</td><td>Size Limit</td><td><b>S2</b></td><td>Files >50MB rejected with error</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-008.png</td></tr>
     <tr><td>TC-009</td><td>Step 2</td><td>Min Row Check</td><td><b>S2</b></td><td>Datasets <10 rows rejected</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-009.png</td></tr>
-    <tr style="background-color: #fff5f5;"><td>TC-010</td><td>Step 2</td><td>Numeric Check</td><td><b>S2</b></td><td>Error if no numeric columns found</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">TC-010.png</td></tr>
+    <tr style="background-color: #fff5f5;"><td>TC-010</td><td>Step 2</td><td>Numeric Check</td><td><b>S2</b></td><td>Error if no numeric columns found</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">TC-010.png</td></tr>
     <tr><td>TC-011</td><td>Step 2</td><td>Missing Values</td><td><b>S3</b></td><td>Columns with missing values are flagged</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-011.png</td></tr>
     <tr><td>TC-012</td><td>Step 2</td><td>Outcome Dist.</td><td><b>S3</b></td><td>Counts per outcome category shown</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-012.png</td></tr>
     <tr><td>TC-013</td><td>Step 2</td><td>Imbalance Warn</td><td><b>S3</b></td><td>Warning for rare outcome categories</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-013.png</td></tr>
