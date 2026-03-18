@@ -65,13 +65,17 @@ for healthcare professionals navigating the 7-step clinical pipeline.
     <th style="padding: 8px; border: 1px solid #ddd;">Description</th>
   </tr>
 
-  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/preprocess</code></td><td style="padding: 8px; border: 1px solid #ddd;">Clean and split CSV</td></tr>
-  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/train</code></td><td style="padding: 8px; border: 1px solid #ddd;">Train model</td></tr>
-  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/predict</code></td><td style="padding: 8px; border: 1px solid #ddd;">Prediction</td></tr>
-  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/explain</code></td><td style="padding: 8px; border: 1px solid #ddd;">Feature importance</td></tr>
-  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/bias-check</code></td><td style="padding: 8px; border: 1px solid #ddd;">Fairness metrics</td></tr>
-  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/metrics</code></td><td style="padding: 8px; border: 1px solid #ddd;">Evaluation metrics</td></tr>
-  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/docs</code></td><td style="padding: 8px; border: 1px solid #ddd;">FastAPI docs</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/preprocess</code></td><td style="padding: 8px; border: 1px solid #ddd;">Clean and split uploaded CSV</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/train</code></td><td style="padding: 8px; border: 1px solid #ddd;">Train selected model with given parameters</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/predict</code></td><td style="padding: 8px; border: 1px solid #ddd;">Run prediction on test set</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/explain</code></td><td style="padding: 8px; border: 1px solid #ddd;">Feature importance / SHAP values</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/bias-check</code></td><td style="padding: 8px; border: 1px solid #ddd;">Subgroup fairness metrics</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/metrics</code></td><td style="padding: 8px; border: 1px solid #ddd;">Model evaluation metrics</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/certificate</code></td><td style="padding: 8px; border: 1px solid #ddd;">Generate PDF summary certificate</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">GET</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/docs</code></td><td style="padding: 8px; border: 1px solid #ddd;">Auto-generated FastAPI documentation</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/schema/validate</code></td><td style="padding: 8px; border: 1px solid #ddd;">Validate data schema</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/model/train</code></td><td style="padding: 8px; border: 1px solid #ddd;">Train model with parameters</td></tr>
+  <tr><td style="padding: 8px; border: 1px solid #ddd;">POST</td><td style="padding: 8px; border: 1px solid #ddd;"><code>/api/model/metrics</code></td><td style="padding: 8px; border: 1px solid #ddd;">Compute confusion matrix</td></tr>
 </table>
 
 <div style="background-color: #fff9db; padding: 15px; border-radius: 8px; border: 1px solid #fab005; margin-bottom: 25px;">
