@@ -16,7 +16,7 @@
   </tr>
   <tr>
     <td style="padding: 10px; border: 1px solid #ddd;"><b>Frontend</b></td>
-    <td style="padding: 10px; border: 1px solid #ddd;">React 18 + Vite</td>
+    <td style="padding: 10px; border: 1px solid #ddd;">HTML/CSS/JS</td>
     <td style="padding: 10px; border: 1px solid #ddd;">Browser-based UI, stepper-driven workflow, and dynamic visualization charts.</td>
   </tr>
   <tr>
