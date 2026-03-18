@@ -14,6 +14,6 @@ Our application follows the clinical ML pipeline defined in the project requirem
 7. **Ethics & Bias:** Ensuring fairness and EU AI Act compliance.
 
 ### ⚙️ Tech Stack
-- **Frontend:** React 18 + Vite
+- **Frontend:** HTML/CSS/JS
 - **Backend:** FastAPI
 - **ML Engine:** Scikit-learn (KNN, SVM, Decision Tree, Random Forest, Logistic Regression, Naive Bayes)
