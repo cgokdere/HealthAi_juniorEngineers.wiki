@@ -93,16 +93,16 @@ Bu haliyle rapor, şu anki geliştirme aşamanıza tam uyumlu ve profesyonel gö
 <tr><td>TC-018</td><td>Step 3</td><td>Normalization</td><td><b>S2</b></td><td>Z-score, Min-Max, or None applied</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-018.png</td></tr>
 <tr><td>TC-019</td><td>Step 3</td><td>SMOTE Toggle</td><td><b>S4</b></td><td>Synthetic rows created for rare cases</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-019.png</td></tr>
 <tr><td>TC-020</td><td>Step 3</td><td>Prep. Comparison</td><td><b>S1</b></td><td>Before/After dataset comparison shown</td><td style="color: #2ecc71;"><b>✅ Passed</b></td><td align="center">TC-020.png</td></tr>
-<tr style="background-color: #fff5f5;"><td>TC-021</td><td>Step 3</td><td>Step 4 Gate</td><td><b>S2</b></td><td>Step 4 locked until preparation applied</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-022</td><td>Step 4</td><td>Model Selection</td><td><b>S1</b></td><td>Choice of 6 specific ML models</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-023</td><td>Step 4</td><td>Auto-Retrain</td><td><b>S2</b></td><td>Metrics update automatically on change</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-024</td><td>Step 4</td><td>Manual Train</td><td><b>S1</b></td><td>Manual training trigger executes</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-025</td><td>Step 4</td><td>Model Compare</td><td><b>S3</b></td><td>Added to comparison table with metrics</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-026</td><td>Step 4</td><td>Step 5 Gate</td><td><b>S2</b></td><td>Step 5 locked until model is trained</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-027</td><td>Step 5</td><td>Perf. Measures</td><td><b>S1</b></td><td>6 metrics shown with clinical info</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-028</td><td>Step 5</td><td>Confusion Mat.</td><td><b>S1</b></td><td>2x2 matrix with clinical labels</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-029</td><td>Step 5</td><td>ROC Curve</td><td><b>S3</b></td><td>ROC curve with interpretation guide</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
-<tr><td>TC-030</td><td>Step 5</td><td>Sens. Warning</td><td><b>S2</b></td><td>Warning active if Sensitivity < 50%</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
+<tr style="background-color: #fff5f5;"><td>TC-021</td><td>Step 3</td><td>Step 4 Gate</td><td><b>S2</b></td><td>Step 4 locked until preparation applied</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-022</td><td>Step 4</td><td>Model Selection</td><td><b>S1</b></td><td>Choice of 6 specific ML models</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-023</td><td>Step 4</td><td>Auto-Retrain</td><td><b>S2</b></td><td>Metrics update automatically on change</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-024</td><td>Step 4</td><td>Manual Train</td><td><b>S1</b></td><td>Manual training trigger executes</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-025</td><td>Step 4</td><td>Model Compare</td><td><b>S3</b></td><td>Added to comparison table with metrics</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-026</td><td>Step 4</td><td>Step 5 Gate</td><td><b>S2</b></td><td>Step 5 locked until model is trained</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-027</td><td>Step 5</td><td>Perf. Measures</td><td><b>S1</b></td><td>6 metrics shown with clinical info</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-028</td><td>Step 5</td><td>Confusion Mat.</td><td><b>S1</b></td><td>2x2 matrix with clinical labels</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-029</td><td>Step 5</td><td>ROC Curve</td><td><b>S3</b></td><td>ROC curve with interpretation guide</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
+<tr><td>TC-030</td><td>Step 5</td><td>Sens. Warning</td><td><b>S2</b></td><td>Warning active if Sensitivity < 50%</td><td style="color: #e74c3c;"><b>✅ Passed</b></td><td align="center">-</td></tr>
 <tr><td>TC-031</td><td>Step 6</td><td>Step 6 Gate</td><td><b>S4</b></td><td>Step 6 locked until results ready</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
 <tr><td>TC-032</td><td>Step 6</td><td>Global Importance</td><td><b>S4</b></td><td>Bar chart uses clinical terminology</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
 <tr><td>TC-033</td><td>Step 6</td><td>Waterfall Plot</td><td><b>S4</b></td><td>Individual risk factors explained</td><td style="color: #e74c3c;"><b>⏳ Pending</b></td><td align="center">-</td></tr>
