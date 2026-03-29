@@ -5,7 +5,7 @@
 * [[Architecture Decisions]]
 * [[Domain Coverage Plan]]
 * [[Product Backlog]]
-
+* [[Clinical Guide to Prediction Models]]
 ---
 ### 📅 Sprint Management
 * [[Retrospectives]]
