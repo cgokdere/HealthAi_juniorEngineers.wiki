@@ -129,7 +129,7 @@ Even when users do not understand the underlying optimization process, the label
 
 #### Screenshot Evidence
 
-![Logistic Regression tooltip review](images/clinical-tooltips/logistic.jpeg)
+![Logistic Regression](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/Step4_algorithms_tooltips/Logistic_Regression.png)
 
 **Evidence shown in screenshot:**
 - model explanation visible,
@@ -165,7 +165,7 @@ This setting is shown as the method used to decide which question the tree shoul
 
 #### Screenshot Evidence
 
-![Decision Tree tooltip review](images/clinical-tooltips/decisiontree.jpeg)
+![Decision Tree](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/Step4_algorithms_tooltips/Decision_tree.png)
 
 **Evidence shown in screenshot:**
 - model explanation visible,
@@ -199,7 +199,7 @@ This analogy is effective because it translates ensemble behavior into a familia
 
 #### Screenshot Evidence
 
-![Random Forest tooltip review](images/clinical-tooltips/random.jpeg)
+![Random Forest](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/Step4_algorithms_tooltips/Random_forest.png)
 
 **Evidence shown in screenshot:**
 - model explanation visible,
@@ -238,7 +238,7 @@ This makes the setting understandable as a trade-off between flexibility and str
 
 #### Screenshot Evidence
 
-![SVM tooltip review](images/clinical-tooltips/svm.jpeg)
+![SVM](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/Step4_algorithms_tooltips/SVM.png)
 
 **Evidence shown in screenshot:**
 - model explanation visible,
@@ -274,7 +274,7 @@ This value is visible directly in the reviewed screenshot and serves as the mode
 
 #### Screenshot Evidence
 
-![Naive Bayes tooltip review](images/clinical-tooltips/naive.jpeg)
+![Naive Bayes](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/Step4_algorithms_tooltips/Naive_Bayes.png)
 
 **Evidence shown in screenshot:**
 - model explanation visible,
