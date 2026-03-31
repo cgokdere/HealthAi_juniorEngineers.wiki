@@ -40,12 +40,12 @@ For each model, this page documents:
 
 | Model | Screenshot File | Evidence Covered |
 |---|---|---|
-| KNN | `images/clinical-tooltips/knn.jpeg` | Model summary, K parameter, distance measure |
-| Logistic Regression | `images/clinical-tooltips/logistic.jpeg` | Model summary, C parameter, maximum iterations |
-| Decision Tree | `images/clinical-tooltips/decisiontree.jpeg` | Model summary, maximum depth, split criterion |
-| Random Forest | `images/clinical-tooltips/random.jpeg` | Model summary, number of trees, maximum depth per tree |
-| SVM | `images/clinical-tooltips/svm.jpeg` | Model summary, kernel, C parameter |
-| Naïve Bayes | `images/clinical-tooltips/naive.jpeg` | Model summary, general explanation block, variance smoothing |
+| KNN | `docs/Step4_algorithms_tooltips/Knn.jpeg` | Model summary, K parameter, distance measure |
+| Logistic Regression | `docs/Step4_algorithms_tooltips/Logistic_Regression.jpeg` | Model summary, C parameter, maximum iterations |
+| Decision Tree | `docs/Step4_algorithms_tooltips/Decision_tree.jpeg` | Model summary, maximum depth, split criterion |
+| Random Forest | `docs/Step4_algorithms_tooltips/Random_forest.jpeg` | Model summary, number of trees, maximum depth per tree |
+| SVM | `docs/Step4_algorithms_tooltips/SVM.jpeg` | Model summary, kernel, C parameter |
+| Naïve Bayes | `docs/Step4_algorithms_tooltips/Naive_Bayes.jpeg` | Model summary, general explanation block, variance smoothing |
 
 ---
 
