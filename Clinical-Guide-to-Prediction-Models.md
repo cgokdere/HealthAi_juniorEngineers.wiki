@@ -94,7 +94,7 @@ This allows the user to understand that the model has a rule for determining whi
 
 #### Screenshot Evidence
 
-![KNN tooltip review](images/clinical-tooltips/knn.jpeg)
+![KNN](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/Step4_algorithms_tooltips/Knn.png)
 
 **Evidence shown in screenshot:**
 - model explanation visible,
