@@ -57,7 +57,7 @@
 > **Domains Implemented:** 20 / 20 (all domains complete)  
 > **Sprint Goal:** Transform the model into a fully explainable, clinically interpretable, and bias-aware end-to-end AI system.
 
-📄 **[Download Full PDF Report](LINK_BURAYA_EKLE)**
+📄 **[Download Full PDF Report](https://github.com/user-attachments/files/26726623/WeeklyProgressReport_Week9_Sprint4.pdf)**
 
 ---
 
@@ -226,3 +226,4 @@ Sprint 4 retrospective insights based on team discussion:
 | End-to-end pipeline integrity | Documentation parity with implementation | Pre-sprint acceptance criteria review |
 | | Load time for Explainability step | Automated screenshot regression tests |
 | | | Usability testing with non-CS participants |
+
