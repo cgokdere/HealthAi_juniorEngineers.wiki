@@ -47,3 +47,4 @@
 <div style="padding: 15px; background-color: #e3f2fd; border-radius: 5px; text-align: center;">
   <strong>Action Item:</strong> As the QA & Documentation Lead, a new task breakdown template will be implemented for Sprint 2 to address the "Improve" feedback.
 </div>
+[İndir](https://github.com/cgokdere/HealthAi_juniorEngineers/issues/25#issue-4264411446)
