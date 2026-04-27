@@ -3,7 +3,7 @@
 **HEALTH-AI ML Learning Tool · SENG 384 — Software Quality Assurance**  
 Last updated: April 23, 2026 · Total violations: 12 · Lighthouse-confirmed: 3 · Manual-identified: 9 · All items: Closed
 
-📄 [Download Full PDF](Accessibility_Fix_Log_FINAL.pdf)
+📄 [Download Full PDF](https://github.com/cgokdere/HealthAi/raw/main/docs/Accessibility_Fix_Log_FINAL.pdf)
 
 ---
 
