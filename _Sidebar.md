@@ -3,6 +3,7 @@
 * [[Definition of Done]]
 * [[Manual Test Plan]]
 * [[Architecture Decisions]]
+* [[API Reference]]
 * [[Domain Coverage Plan]]
 * [[Product Backlog]]
 * [[Clinical Guide to Prediction Models]]
