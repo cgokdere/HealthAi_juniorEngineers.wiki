@@ -7,7 +7,7 @@
 > **Total Screenshots:** 32 (Images 1–32)  
 > **User Stories Covered:** US-001 through US-040  
 
-📄 **[Download Full PDF Report](LINK_BURAYA_EKLE)**
+📄 **[Download Full PDF Report](https://github.com/cgokdere/HealthAi_juniorEngineers/blob/main/docs/SENG430_Sprint5_Regression_Test_Report.pdf)**
 
 ---
 
