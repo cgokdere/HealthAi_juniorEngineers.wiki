@@ -9,7 +9,7 @@
 
 📄 **[Download Full PDF Report](https://github.com/cgokdere/HealthAi_juniorEngineers/blob/main/docs/SENG430_Sprint5_Regression_Test_Report.pdf)**
 📄 **[Download Sprint 2 PDF Report](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/SENG384_Test_Report%20(1).pdf)**
-📄 **[Download Sprint 3 PDF Report](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/SENG384_Test_Report%20(1).pdf)**
+📄 **[Download Sprint 3 PDF Report](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/HealthAI_Manual_Test_Report_Steps4_5.pdf)**
 📄 **[Download Sprint 4 PDF Report](https://raw.githubusercontent.com/cgokdere/HealthAi_juniorEngineers/main/docs/SENG430_Sprint4_FullPipeline_v4%20(2).pdf)**
 
 
